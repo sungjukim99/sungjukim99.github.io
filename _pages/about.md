@@ -10,13 +10,12 @@ redirect_from:
 
 {% include base_path %}
 
-I am a Ph.D. student at [CASLAB](https://caslab-yonsei.github.io/), Yonsei University, advised by [Prof. Daehoon Kim](https://sites.google.com/view/daehoonkim). My research focuses on **Computer Architecture and Systems**, particularly ML Systems, 3D Gaussian Splatting & Rendering Systems, and Hardware Security.
+I am a Ph.D. student at [CASLAB](https://caslab-yonsei.github.io/), Yonsei University, advised by [Prof. Daehoon Kim](https://sites.google.com/view/daehoonkim). My research focuses on **Computer Architecture and Systems**, particularly ML Systems and Hardware Security.
 
 ## Research Interests
 
 <ul class="research-interests">
-  <li><strong>ML Systems.</strong> Optimization of machine learning models and workloads across hardware and software stacks.</li>
-  <li><strong>3D Gaussian Splatting &amp; Rendering Systems.</strong> Scalable training and real-time acceleration for neural rendering and 3DGS workloads.</li>
+  <li><strong>ML Systems.</strong> Optimization of machine learning models and workloads across hardware and software stacks (e.g., 3D Gaussian Splatting).</li>
   <li><strong>Hardware Security.</strong> Defense mechanisms against RowHammer attacks and microarchitectural side channels.</li>
 </ul>
 
