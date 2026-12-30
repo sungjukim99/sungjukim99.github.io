@@ -1,0 +1,25 @@
+{% assign teaching_by_institution = site.teaching | reverse | group_by: "venue" %}
+<div class="teaching-experience">
+  {% for institution in teaching_by_institution %}
+    <h3 class="record-institution">{{ institution.name }}</h3>
+    {% assign teaching_by_course = institution.items | group_by: "title" %}
+    <div class="academic-records">
+      {% for course in teaching_by_course %}
+        <div class="academic-record teaching-record">
+          <div>{{ course.name }}</div>
+          <span class="record-date">
+            {% for appointment in course.items %}
+              {% assign term = appointment.type | remove_first: "Teaching Assistant (" | remove: ")" %}
+              {% if include.detail_links %}
+                <a href="{{ base_path }}{{ appointment.url }}">{{ term }}</a>
+              {% else %}
+                {{ term }}
+              {% endif %}
+              {% unless forloop.last %} · {% endunless %}
+            {% endfor %}
+          </span>
+        </div>
+      {% endfor %}
+    </div>
+  {% endfor %}
+</div>
