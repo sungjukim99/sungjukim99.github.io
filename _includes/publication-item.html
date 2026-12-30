@@ -16,6 +16,7 @@
       {% endif %}
     </h3>
     <p class="pub-authors">{{ pub.authors }}</p>
+    {% unless include.cv %}
     <div class="pub-actions">
       {% if pub.pdfurl %}
         <a class="pub-btn" href="{{ pub.pdfurl }}" target="_blank" rel="noopener">
@@ -33,7 +34,7 @@
         </a>
       {% endif %}
       {% if pub.bibtex %}
-        <button type="button" class="pub-btn pub-bib-toggle" data-target="{{ bib_id }}" aria-expanded="false">
+        <button type="button" class="pub-btn pub-bib-toggle" data-target="{{ bib_id }}" aria-controls="{{ bib_id }}" aria-expanded="false">
           <i class="fas fa-quote-right" aria-hidden="true"></i> BibTeX
         </button>
       {% endif %}
@@ -47,5 +48,6 @@
         <pre><code id="{{ bib_id }}-code">{{ pub.bibtex | strip | escape }}</code></pre>
       </div>
     {% endif %}
+    {% endunless %}
   </div>
 </article>
