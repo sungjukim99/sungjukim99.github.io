@@ -5,7 +5,17 @@ category: manuscripts
 permalink: /publication/2026-residualevil-cal
 date: 2026-07-24
 venue: 'IEEE Computer Architecture Letters (CAL), 2026'
+venue_short: 'IEEE CAL'
+year: 2026
+authors: 'Minwoo Jang, Hyosang Kim, <strong>Sungju Kim</strong>, and Daehoon Kim*'
+doiurl: 'https://ieeexplore.ieee.org/document/11627407/'
 paperurl: 'https://ieeexplore.ieee.org/document/11627407/'
-citation: 'Minwoo Jang, Hyosang Kim, <b>Sungju Kim</b>, and Daehoon Kim*. (2026). &quot;ResidualEvil: Exploiting Post-Squash MSHR Contention for Transient Execution Attacks.&quot; <i>IEEE Computer Architecture Letters (CAL)</i>.'
+bibtex: |
+  @article{jang2026residualevil,
+    title={ResidualEvil: Exploiting Post-Squash MSHR Contention for Transient Execution Attacks},
+    author={Jang, Minwoo and Kim, Hyosang and Kim, Sungju and Kim, Daehoon},
+    journal={IEEE Computer Architecture Letters},
+    year={2026}
+  }
 ---
 Minwoo Jang, Hyosang Kim, **Sungju Kim**, and Daehoon Kim\*

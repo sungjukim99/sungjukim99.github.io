@@ -1,0 +1,51 @@
+{% assign pub = include.post | default: post %}
+{% assign bib_id = "bib-" | append: pub.slug %}
+<article class="pub-item">
+  <div class="pub-venue-col">
+    <span class="pub-venue-badge">{{ pub.venue_short | default: pub.venue }}</span>
+    <span class="pub-year">{{ pub.year | default: pub.date | date: "%Y" }}</span>
+  </div>
+  <div class="pub-body-col">
+    <h3 class="pub-title">
+      {% if pub.pdfurl %}
+        <a href="{{ pub.pdfurl }}" target="_blank" rel="noopener">{{ pub.title }}</a>
+      {% elsif pub.doiurl %}
+        <a href="{{ pub.doiurl }}" target="_blank" rel="noopener">{{ pub.title }}</a>
+      {% else %}
+        <a href="{{ base_path }}{{ pub.url }}">{{ pub.title }}</a>
+      {% endif %}
+    </h3>
+    <p class="pub-authors">{{ pub.authors }}</p>
+    <div class="pub-actions">
+      {% if pub.pdfurl %}
+        <a class="pub-btn" href="{{ pub.pdfurl }}" target="_blank" rel="noopener">
+          <i class="fas fa-file-pdf" aria-hidden="true"></i> PDF
+        </a>
+      {% endif %}
+      {% if pub.doiurl %}
+        <a class="pub-btn" href="{{ pub.doiurl }}" target="_blank" rel="noopener">
+          <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> {{ pub.link_label | default: "DOI" }}
+        </a>
+      {% endif %}
+      {% if pub.codeurl %}
+        <a class="pub-btn" href="{{ pub.codeurl }}" target="_blank" rel="noopener">
+          <i class="fab fa-github" aria-hidden="true"></i> Code
+        </a>
+      {% endif %}
+      {% if pub.bibtex %}
+        <button type="button" class="pub-btn pub-bib-toggle" data-target="{{ bib_id }}" aria-expanded="false">
+          <i class="fas fa-quote-right" aria-hidden="true"></i> BibTeX
+        </button>
+      {% endif %}
+    </div>
+    {% if pub.bibtex %}
+      <div id="{{ bib_id }}" class="pub-bibtex" hidden>
+        <div class="pub-bibtex-bar">
+          <span>BibTeX</span>
+          <button type="button" class="pub-copy-btn" data-copy-from="{{ bib_id }}-code">Copy</button>
+        </div>
+        <pre><code id="{{ bib_id }}-code">{{ pub.bibtex | strip | escape }}</code></pre>
+      </div>
+    {% endif %}
+  </div>
+</article>

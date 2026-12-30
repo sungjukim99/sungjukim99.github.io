@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Sungju Kim"
   pronouns         : # example: "she/her"  
-  bio              : "Ph.D. Student at CASLAB, Yonsei University. Computer Architecture & Systems."
+  bio              : "Ph.D. Student<br>CASLAB · Yonsei University<br>Computer Architecture & Systems"
   location         : "Seoul, Republic of Korea"
   employer         : "Yonsei University"
   uri              : # URL
@@ -85,11 +85,11 @@ author:
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   conferences:
-    title: 'International Conference Papers'
+    title: 'International Conferences'
   manuscripts:
-    title: 'International Journal Articles'
+    title: 'International Journals'
   domestic:
-    title: 'Domestic Conference Papers'
+    title: 'Domestic Conferences'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
