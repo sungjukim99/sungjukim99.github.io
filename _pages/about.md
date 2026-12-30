@@ -10,26 +10,28 @@ redirect_from:
 
 {% include base_path %}
 
-I am a Ph.D. student at Yonsei University, advised by [Prof. Daehoon Kim](https://sites.google.com/view/daehoonkim). My research focuses on **Computer Architecture and Systems**, particularly ML Systems and Hardware Security.
+I am a Ph.D. student at [CASLAB](https://caslab-yonsei.github.io/), Yonsei University, advised by [Prof. Daehoon Kim](https://sites.google.com/view/daehoonkim). My research focuses on **Computer Architecture and Systems**, particularly ML Systems, 3D Gaussian Splatting & Rendering Systems, and Hardware Security.
 
 ## Research Interests
 
 <ul class="research-interests">
   <li><strong>ML Systems.</strong> Optimization of machine learning models and workloads across hardware and software stacks.</li>
+  <li><strong>3D Gaussian Splatting &amp; Rendering Systems.</strong> Scalable training and real-time acceleration for neural rendering and 3DGS workloads.</li>
   <li><strong>Hardware Security.</strong> Defense mechanisms against RowHammer attacks and microarchitectural side channels.</li>
 </ul>
 
 ## Recent News
 
 <ul class="home-news">
+  <li><span class="news-date">Dec 2026</span><span>Released our preprint <strong>Graft</strong> on <a href="https://arxiv.org/abs/2612.28181" target="_blank" rel="noopener">arXiv</a>.</span></li>
   <li><span class="news-date">Sep 2026</span><span>A paper was accepted to <strong>ASPLOS 2027</strong>.</span></li>
   <li><span class="news-date">Jul 2026</span><span>A paper was accepted to <strong>IEEE CAL</strong>.</span></li>
   <li><span class="news-date">Jul 2026</span><span>A paper was accepted to <strong>MICRO 2026</strong>.</span></li>
-  <li><span class="news-date">Jun 2026</span><span>A paper was accepted to <strong>IEEE CAL</strong>.</span></li>
 </ul>
 <details class="earlier-news">
   <summary>Earlier news</summary>
   <ul class="home-news">
+    <li><span class="news-date">Jun 2026</span><span>A paper was accepted to <strong>IEEE CAL</strong>.</span></li>
     <li><span class="news-date">Mar 2026</span><span>Two papers were accepted to <strong>ISCA 2026</strong>.</span></li>
     <li><span class="news-date">Mar 2026</span><span>A paper was accepted to <strong>IEEE CAL</strong>.</span></li>
     <li><span class="news-date">May 2025</span><span>A paper was accepted to <strong>ISLPED 2025</strong>.</span></li>

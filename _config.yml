@@ -30,6 +30,7 @@ author:
   location         : "Seoul, Republic of Korea"
   employer         : "Yonsei University"
   uri              : # URL
+  cv_pdf           : # Optional external or /files/CV.pdf link (opens in browser)
   email            : "sungju.kim@yonsei.ac.kr" 
 
   # Academic websites

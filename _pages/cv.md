@@ -9,6 +9,15 @@ redirect_from:
 
 {% include base_path %}
 
+{% if site.author.cv_pdf %}
+<div class="pub-page-meta">
+  <span class="pub-count">Updated Dec 2026</span>
+  <a class="pub-scholar-link" href="{{ site.author.cv_pdf }}" target="_blank" rel="noopener">
+    View CV (PDF) <span aria-hidden="true">↗</span>
+  </a>
+</div>
+{% endif %}
+
 ## Education
 
 {% include academic-education.html %}
