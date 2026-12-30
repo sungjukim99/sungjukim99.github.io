@@ -40,7 +40,7 @@ I am a Ph.D. student at Yonsei University, advised by [Prof. Daehoon Kim](https:
 ## Selected Publications
 <div class="pub-list pub-list--compact">
   {% for post in site.publications reversed %}
-    {% if post.venue_short == "ASPLOS" or post.venue_short == "MICRO" or post.venue_short == "ISCA" %}
+    {% if post.venue_short == "arXiv" or post.venue_short == "ASPLOS" or post.venue_short == "MICRO" or post.venue_short == "ISCA" %}
       {% include publication-item.html post=post %}
     {% endif %}
   {% endfor %}
