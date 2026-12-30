@@ -22,15 +22,14 @@ I am a Ph.D. student at [CASLAB](https://caslab-yonsei.github.io/), Yonsei Unive
 ## Recent News
 
 <ul class="home-news">
-  <li><span class="news-date">Dec 2026</span><span>Released our preprint <strong>Graft</strong> on <a href="https://arxiv.org/abs/2612.28181" target="_blank" rel="noopener">arXiv</a>.</span></li>
   <li><span class="news-date">Sep 2026</span><span>A paper was accepted to <strong>ASPLOS 2027</strong>.</span></li>
   <li><span class="news-date">Jul 2026</span><span>A paper was accepted to <strong>IEEE CAL</strong>.</span></li>
   <li><span class="news-date">Jul 2026</span><span>A paper was accepted to <strong>MICRO 2026</strong>.</span></li>
+  <li><span class="news-date">Jun 2026</span><span>A paper was accepted to <strong>IEEE CAL</strong>.</span></li>
 </ul>
 <details class="earlier-news">
   <summary>Earlier news</summary>
   <ul class="home-news">
-    <li><span class="news-date">Jun 2026</span><span>A paper was accepted to <strong>IEEE CAL</strong>.</span></li>
     <li><span class="news-date">Mar 2026</span><span>Two papers were accepted to <strong>ISCA 2026</strong>.</span></li>
     <li><span class="news-date">Mar 2026</span><span>A paper was accepted to <strong>IEEE CAL</strong>.</span></li>
     <li><span class="news-date">May 2025</span><span>A paper was accepted to <strong>ISLPED 2025</strong>.</span></li>
