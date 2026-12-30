@@ -3,7 +3,7 @@
 <article class="pub-item">
   <div class="pub-venue-col">
     <span class="pub-venue-badge">{{ pub.venue_short | default: pub.venue }}</span>
-    <span class="pub-year">{{ pub.year | default: pub.date | date: "%Y" }}</span>
+    <span class="pub-year">{% if pub.year %}{{ pub.year }}{% else %}{{ pub.date | date: "%Y" }}{% endif %}</span>
   </div>
   <div class="pub-body-col">
     <h3 class="pub-title">
