@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: academic
 title: "Publications"
 permalink: /publications/
 author_profile: true
@@ -41,41 +41,3 @@ author_profile: true
     {% endfor %}
   </div>
 {% endif %}
-
-<script>
-  document.addEventListener("click", function (e) {
-    var toggle = e.target.closest(".pub-bib-toggle");
-    if (toggle) {
-      var id = toggle.getAttribute("data-target");
-      var box = document.getElementById(id);
-      if (!box) return;
-      var open = box.hasAttribute("hidden");
-      if (open) {
-        box.removeAttribute("hidden");
-        toggle.setAttribute("aria-expanded", "true");
-        toggle.classList.add("is-active");
-      } else {
-        box.setAttribute("hidden", "");
-        toggle.setAttribute("aria-expanded", "false");
-        toggle.classList.remove("is-active");
-      }
-      return;
-    }
-
-    var copyBtn = e.target.closest(".pub-copy-btn");
-    if (copyBtn) {
-      var codeId = copyBtn.getAttribute("data-copy-from");
-      var codeEl = document.getElementById(codeId);
-      if (!codeEl || !navigator.clipboard) return;
-      navigator.clipboard.writeText(codeEl.textContent).then(function () {
-        var orig = copyBtn.textContent;
-        copyBtn.textContent = "Copied!";
-        copyBtn.classList.add("is-copied");
-        setTimeout(function () {
-          copyBtn.textContent = orig;
-          copyBtn.classList.remove("is-copied");
-        }, 1600);
-      });
-    }
-  });
-</script>

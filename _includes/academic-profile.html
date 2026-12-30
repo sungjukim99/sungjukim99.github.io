@@ -1,0 +1,25 @@
+{% assign profile = site.author %}
+<aside class="academic-profile" aria-label="Researcher profile">
+  {% if profile.avatar %}
+    <a class="profile-portrait" href="{{ base_path }}/" aria-label="{{ site.title }} — home">
+      {% if profile.avatar contains "://" %}
+        <img src="{{ profile.avatar }}" alt="{{ profile.name }}" width="210" height="210" fetchpriority="high">
+      {% else %}
+        <img src="{{ base_path }}/images/{{ profile.avatar }}" alt="{{ profile.name }}" width="210" height="210" fetchpriority="high">
+      {% endif %}
+    </a>
+  {% endif %}
+  <div class="profile-summary">
+    {% unless page.url == "/" %}
+      <a class="profile-name" href="{{ base_path }}/">{{ profile.name }}</a>
+    {% endunless %}
+    {% if profile.bio %}<p class="profile-bio">{{ profile.bio }}</p>{% endif %}
+  </div>
+  <ul class="profile-links">
+    {% if profile.email %}<li><a href="mailto:{{ profile.email }}"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>{% endif %}
+    {% if profile.googlescholar %}<li><a href="{{ profile.googlescholar }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a></li>{% endif %}
+    {% if profile.orcid %}<li><a href="{{ profile.orcid }}" target="_blank" rel="noopener"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></li>{% endif %}
+    {% if profile.github %}<li><a href="https://github.com/{{ profile.github }}" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>{% endif %}
+  </ul>
+  {% if profile.location %}<p class="profile-location">{{ profile.location }}</p>{% endif %}
+</aside>
