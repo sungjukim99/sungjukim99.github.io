@@ -1,6 +1,6 @@
 ---
-layout: archive
-title: "CV"
+layout: academic
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -10,41 +10,32 @@ redirect_from:
 {% include base_path %}
 
 ## Education
-* **Ph.D. in Electrical and Electronic Engineering**, Yonsei University · Mar. 2025–Present
-  <br><span class="meta-muted">Advisor: <a href="https://sites.google.com/view/daehoonkim">Prof. Daehoon Kim</a></span>
-* **M.S. in Electrical Engineering and Computer Science**, DGIST · Feb. 2025
-  <br><span class="meta-muted">Advisor: <a href="https://sites.google.com/view/daehoonkim">Prof. Daehoon Kim</a> · Thesis: <em>“MX-Format Quantization Optimization for Lightning-NeRF”</em></span>
-* **B.S. in Transdisciplinary Studies**, DGIST · Aug. 2022
+
+{% include academic-education.html %}
 
 ## Publications
-<ul class="cv-pub-list">
-{% for post in site.publications reversed %}
-  <li>
-    <span class="cv-venue">{{ post.venue_short | default: post.venue }} {{ post.year }}</span>
-    <span class="cv-pub-title">{{ post.title }}</span>
-    <div class="cv-pub-authors">{{ post.authors }}</div>
-  </li>
-{% endfor %}
-</ul>
+
+<div class="pub-list pub-list--cv">
+  {% for post in site.publications reversed %}
+    {% include publication-item.html post=post cv=true %}
+  {% endfor %}
+</div>
 
 ## Projects
-* **Chips and AI Innovation Center**, IITP–Yonsei Univ · 2025–2030
-* **Industry–Academia Collaboration Project**, Samsung Electronics · 2025–2026
-* **ML Compiler for On-Device AI**, IITP–ETRI · 2025–2027
-* **Data Utilization Planning and Verification for Fine-Tuning and Inference of On-Device Generative Models**, NIA · 2024
-* **Development of an On-Device NPU Architecture for Accelerating Generative AI Models**, Samsung Research · 2024
-* **AI Training Data Construction Project**, NIA · 2023
-* **Research on Memory-Centric Next-Generation Computing System Architectures**, IITP · 2022
 
-## Teaching
-<ul class="cv-teach-list">
-{% for post in site.teaching reversed %}
-  <li>
-    <strong>{{ post.title }}</strong> — {{ post.venue }}
-    <span class="meta-muted">· {{ post.type }}</span>
-  </li>
-{% endfor %}
-</ul>
+<div class="academic-records">
+  <div class="academic-record"><div><strong>Chips and AI Innovation Center</strong><div class="record-meta">IITP–Yonsei Univ</div></div><span class="record-date">2025–2030</span></div>
+  <div class="academic-record"><div><strong>Industry–Academia Collaboration Project</strong><div class="record-meta">Samsung Electronics</div></div><span class="record-date">2025–2026</span></div>
+  <div class="academic-record"><div><strong>ML Compiler for On-Device AI</strong><div class="record-meta">IITP–ETRI</div></div><span class="record-date">2025–2027</span></div>
+  <div class="academic-record"><div><strong>Data Utilization Planning and Verification for Fine-Tuning and Inference of On-Device Generative Models</strong><div class="record-meta">NIA</div></div><span class="record-date">2024</span></div>
+  <div class="academic-record"><div><strong>Development of an On-Device NPU Architecture for Accelerating Generative AI Models</strong><div class="record-meta">Samsung Research</div></div><span class="record-date">2024</span></div>
+  <div class="academic-record"><div><strong>AI Training Data Construction Project</strong><div class="record-meta">NIA</div></div><span class="record-date">2023</span></div>
+  <div class="academic-record"><div><strong>Research on Memory-Centric Next-Generation Computing System Architectures</strong><div class="record-meta">IITP</div></div><span class="record-date">2022</span></div>
+</div>
+
+## Teaching Assistant Experience
+
+{% include teaching-experience.html %}
 
 ## Skills
 * **Programming Languages:** C, C++, Python, Bash, CUDA
