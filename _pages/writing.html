@@ -1,0 +1,32 @@
+---
+layout: academic
+title: "Writing"
+permalink: /writing/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% if site.posts.size > 0 %}
+  <div class="pub-page-meta">
+    <span class="pub-count">{{ site.posts.size }} {% if site.posts.size == 1 %}note{% else %}notes{% endif %}</span>
+  </div>
+
+  <div class="academic-records writing-list">
+    {% for post in site.posts %}
+      <article class="academic-record writing-entry">
+        <div>
+          <a class="writing-entry-title" href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+          {% if post.summary or post.excerpt %}
+            <div class="record-meta">{{ post.summary | default: post.excerpt | strip_html | truncate: 180 }}</div>
+          {% endif %}
+        </div>
+        <time class="record-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+      </article>
+    {% endfor %}
+  </div>
+{% else %}
+  <p class="writing-empty">
+    Notes and essays on computer architecture, ML systems, and 3D Gaussian Splatting will appear here.
+  </p>
+{% endif %}

@@ -430,3 +430,49 @@ strong { font-weight: 600; }
   .pub-item, .academic-record { break-inside: avoid; }
   .academic-content h2 { break-after: avoid; }
 }
+
+/* Writing section & individual essays */
+.writing-empty {
+  color: var(--sj-secondary);
+  font-style: italic;
+  margin-top: 8px;
+}
+.writing-entry-title {
+  font-weight: 600;
+  color: var(--sj-title) !important;
+  font-size: 19px;
+  line-height: 1.38;
+}
+.writing-entry-title:hover {
+  color: var(--sj-primary) !important;
+}
+.writing-back-top {
+  margin: 0 0 10px !important;
+  font-size: 15.5px !important;
+}
+.writing-post-meta {
+  color: var(--sj-secondary);
+  font-size: 16px !important;
+  margin: 8px 0 0 !important;
+}
+.writing-body h2 {
+  font-size: 24px;
+  line-height: 1.28;
+  font-weight: 600;
+  color: var(--sj-title);
+  margin: 30px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--sj-border);
+}
+.writing-body h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--sj-title);
+  margin: 24px 0 8px;
+}
+.writing-back-bottom {
+  margin-top: 36px !important;
+  padding-top: 16px;
+  border-top: 1px solid var(--sj-border);
+  font-size: 16px !important;
+}
